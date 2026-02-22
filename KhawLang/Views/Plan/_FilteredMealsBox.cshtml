@@ -1,0 +1,17 @@
+@model IEnumerable<IGrouping<Meal, MealTag>>
+
+@foreach (var product in Model)
+{
+    var meal = product.Key;
+    @* var tags = product.Select(mt => mt.Tag); *@
+    <div class="col-4 p-0 ">
+        <div class="card">
+            <img src="@Url.Content(meal.Image)" class="card-img-center" alt="...">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">@meal.Name</h5>
+                <p class="card-text">@meal.Description</p>
+                <button style="border-radius: 20px; padding: 5px 10px; background-color: white; color: #003366; font-weight: bold; border: none;" onclick="add(@meal.MealId)" >Add to Cart</button>
+            </div>
+        </div>
+    </div>
+}

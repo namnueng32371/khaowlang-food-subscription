@@ -1,0 +1,393 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\KhawLang.bundle.scp.css",
+      "PackagePath": "staticwebassets\\KhawLang.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu10.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu10.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu11.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu11.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu12.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu12.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu2.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu2.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu3.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu3.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu4.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu4.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu5.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu5.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu6.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu6.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu7.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu7.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu8.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu8.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Allmenu9.png",
+      "PackagePath": "staticwebassets\\img\\Allmenu9.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\HighProtein.png",
+      "PackagePath": "staticwebassets\\img\\HighProtein.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\HotRW1.png",
+      "PackagePath": "staticwebassets\\img\\HotRW1.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\HotRW2.png",
+      "PackagePath": "staticwebassets\\img\\HotRW2.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\HotRW3.png",
+      "PackagePath": "staticwebassets\\img\\HotRW3.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Khao Lang 2.png",
+      "PackagePath": "staticwebassets\\img\\Khao Lang 2.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Khao Lang LOGO.png",
+      "PackagePath": "staticwebassets\\img\\Khao Lang LOGO.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\Popular.png",
+      "PackagePath": "staticwebassets\\img\\Popular.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\bannergift.png",
+      "PackagePath": "staticwebassets\\img\\bannergift.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\bg-banner.png",
+      "PackagePath": "staticwebassets\\img\\bg-banner.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\bg-signup.png",
+      "PackagePath": "staticwebassets\\img\\bg-signup.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\hiwstep1.png",
+      "PackagePath": "staticwebassets\\img\\hiwstep1.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\hiwstep2.png",
+      "PackagePath": "staticwebassets\\img\\hiwstep2.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\hiwstep3.png",
+      "PackagePath": "staticwebassets\\img\\hiwstep3.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\hiwstep4.png",
+      "PackagePath": "staticwebassets\\img\\hiwstep4.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\howitwork\\how1.png",
+      "PackagePath": "staticwebassets\\img\\howitwork\\how1.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\howitwork\\how2.png",
+      "PackagePath": "staticwebassets\\img\\howitwork\\how2.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\howitwork\\how3.png",
+      "PackagePath": "staticwebassets\\img\\howitwork\\how3.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\howitwork\\how4.png",
+      "PackagePath": "staticwebassets\\img\\howitwork\\how4.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\icon\\\uD83E\uDD86 icon _bookmark empty_.png",
+      "PackagePath": "staticwebassets\\img\\icon\\\uD83E\uDD86 icon _bookmark empty_.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\jumbo-1.png",
+      "PackagePath": "staticwebassets\\img\\jumbo-1.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\img\\wellness.png",
+      "PackagePath": "staticwebassets\\img\\wellness.png"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\web web\\KhawLang\\KhawLang\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.KhawLang.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.KhawLang.props",
+      "PackagePath": "build\\KhawLang.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.KhawLang.props",
+      "PackagePath": "buildMultiTargeting\\KhawLang.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.KhawLang.props",
+      "PackagePath": "buildTransitive\\KhawLang.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,297 @@
+﻿@{
+    ViewData["Title"] = "Plans";
+}
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Kanit:wght@100;200;300;400;500;600;700;800&family=Karla:ital,wght@0,200;0,400;0,500;0,700;1,200;1,400;1,500;1,700&family=Montserrat:wght@500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+
+<div class="header">
+    <ul>
+        <li> <div class="cicle">1</div><a href="#">Sign Up</a> </li>
+        <li> <div class="cicle">2</div><a href="#">Plans</a> </li>
+        <li>
+
+            <div class="cicle">3</div>
+            <a asp-area="" asp-controller="Plan" asp-action="SelectMeals">Select Meals</a>
+        </li>
+
+        <li> <div class="cicle">4</div><a href="#">Place Order</a> </li>
+        <div class="lineplans">
+        </div>
+    </ul>
+</div>
+
+<div class="TopBox">
+    <div class="row mw-100">
+        <div class="box1 col-7 d-xxl-inline-flex gap-5">
+            <img src="~/img/icon/🦆 icon _bookmark empty_.png" class="p-2" />
+            <p class="p-2 text-center">
+                Enjoy 100.- off across 6 orders<br />
+                plus, your first order ships free!
+            </p>
+        </div>
+        <div class="box2 col-4 d-xxl-inline-flex  align-items-center">
+            <p class="Redeem1 p-2 redeem-offer text-white fw-bold">REDEEM OFFER</p>
+            <p class="Redeem2 p-2 fw-bold" style="color: #00A979;">REDEEM DETALS </p>
+            </>
+        </div>
+    </div>
+</div>
+
+<div class="text-center " style="font-weight:600;font-size:32px;">Personalize your meal kit</div>
+<p class="PP text-black text-center">Get excited—your choice of 70+ weekly meals is just a few steps away.</p>
+<!--  -->
+<div class="boxcontent mx-auto" style="width: 970px; height: 683px; background-color: white; padding: 20px;margin-bottom:5vw;">
+    <!-- แถวที่ 1 -->
+    <div class="contentpick mt-3">
+        <div class="box-1">
+            <div class="sub-box" style="height: 120px; width:370px;background-color: white; border:0.5px solid black;margin:10px;border-radius:1vw;">
+                Top Chef pick
+                <p class="text-black" style="font-size:12px;">Our Test kitchen’s top picks</p>
+            </div>
+        </div>
+        <div class="sub-box" style="height: 120px; width:370px;background-color: white;  border:0.5px solid black;margin:10px;border-radius:1vw;">
+            Vegetarian
+            <p class="text-black" style="font-size:12px;">Our delicious plant-based meals</p>
+        </div>
+    </div>
+    <!-- แถวที่ 2 -->
+    <div class="contentpick">
+        <div class="box-1">
+            <div class="sub-box" style="height: 120px; width:370px;background-color: white; border:0.5px solid black;margin:10px;border-radius:1vw;">
+                Lean & Clean
+                <p class="text-black" style="font-size:12px;">Our Test kitchen’s top picks</p>
+            </div>
+        </div>
+        <div class="sub-box" style="height: 120px; width:370px;background-color: white;  border:0.5px solid black;margin:10px;border-radius:1vw;">
+            Fast & Easy
+            <p class="text-black" style="font-size:12px;">
+                Time-saving meals including<br />
+                quick Prep and Heat & Eat Options
+            </p>
+        </div>
+    </div>
+    <div class="text-center mt-3 mb-3" style="font-family: 'Kanit', sans-serif;">บริการอาหารสดและพร้อมรับประทาน</div>
+    <div class="Numberserving">
+        <p class="text-black" style="padding-right:50px;">Number of serving</p>
+        <div class="button-container">
+            <div class="boxbotton" onclick="handleButtonClick(1)">1</div>
+            <div class="boxbotton" onclick="handleButtonClick(2)">2</div>
+            <div class="boxbotton" onclick="handleButtonClick(3)">3</div>
+            <div class="boxbotton" onclick="handleButtonClick(4)">4</div>
+        </div>
+    </div>
+    <div class="Meals">
+        <p class="text-black mt-5 " style="padding-left:200px;">Meals per week</p>
+    </div>
+    <div class="text-center">
+        <a class="btn btn-lg fw-bold mx-auto" asp-area="" asp-controller="Plan" asp-action="SelectMeals" style="background-color: #FF6B00;color:white; border-radius: 20px; padding: 10px 60px; margin-top: 50px; ">
+    Contunue
+		</a>
+	</div>
+
+  
+
+
+<style>
+
+        body {
+            background-color: #F2F2F2;
+            font-family: 'Roboto', sans-serif;
+        }
+    .boxcontent {
+        margin-bottom: 2vw;
+    }
+
+    .center-container a {
+        color: white;
+    }
+
+    .center-container {
+        margin-top: 50px;
+        width: 160px;
+        height: 60px;
+        background: #FF6B00;
+        border-radius: 93px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .Numberserving {
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+
+    .button-container {
+        display: flex;
+        margin-top: 20px;
+    }
+
+    .boxbotton {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 50px;
+        width: 90px;
+        padding: 10px;
+        border: 1px solid #000;
+        cursor: pointer;
+        transition: background-color 0.3s; /* เพื่อทำให้การเปลี่ยนสีมีอนิเมชัน */
+    }
+
+    .number-button:hover {
+        background-color: #007bff; /* สีน้ำเงิน */
+        color: #fff; /* สีข้อความเป็นขาว */
+    }
+
+    .number-button:hover {
+        background-color: #007bff; /* สีน้ำเงิน */
+        color: #fff; /* สีข้อความเป็นขาว */
+    }
+
+    .contentpick {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .sub-box {
+        padding-top: 20px;
+        padding-left: 100px;
+    }
+
+    .PP {
+        color: #1E1E1E;
+        font-size: 20px;
+        font-family: Roboto;
+        font-weight: 300;
+        line-height: 50px;
+        letter-spacing: 1px;
+    }
+
+    .redeem-offer {
+        box-sizing: border-box;
+        font-family: 'Roboto', sans-serif;
+        margin-right: 20px;
+        color: white;
+        text-align: center;
+        background-color: #00A979; /* สีเขียว */
+        width: 180px; /* padding ด้านบนล่าง 10px, padding ด้านซ้ายและด้านขวา 20px */
+        border-radius: 20px; /* มี border-radius */
+    }
+
+    * {
+        text-decoration: none;
+        margin: 0;
+        padding-top: 0;
+        box-sizing: border-box;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    main {
+        background-color: #F5F5F5;
+    }
+
+    .header {
+        background: #F5F5F5;
+        height: 5vw;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .logo {
+        margin-left: 2vw;
+    }
+
+    .header ul {
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        gap: 3vw;
+    }
+
+        .header ul li {
+            align-items: center;
+            display: flex;
+            list-style: none;
+            letter-spacing: 0.05vw;
+        }
+
+    a {
+        padding-left: 0.25vw;
+        font-size: 0.9vw;
+        color: black;
+        text-decoration: none;
+    }
+
+    .logo {
+        width: 7.5vw;
+        height: 3.25vw;
+
+    }
+    
+    
+    /*header2*/
+    .cicle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 4.5vw;
+        width: 1.65vw;
+        height: 1.65vw;
+        border: solid #707070 0.05vw;
+    }
+
+
+    .TopBox {
+        margin-left: 20%;
+        margin-right: 20%;
+        margin-top: 2.5vw;
+        margin-bottom: 2.5vw;
+        background-color: white;
+        border-radius: 0.5vw;
+        box-shadow: 0vw 0.2vw 0.4vw rgba(0, 0, 0, 0.25);
+    }
+
+        .TopBox p {
+            color: black;
+            margin-top: 0.6vw;
+        }
+
+    .box1 img {
+        margin-left: 5vw;
+        margin-top: 1vw;
+        width: 2.5vw;
+        height: 3vw;
+    }
+
+    .lineplans {
+        background-color: #003366;
+        width: 6.8vw;
+        height: 0.45vw;
+        position: absolute;
+        top: 8.5vw;
+        left: 41vw;
+    }
+
+    .cicle {
+        position: relative;
+        font-size: 1vw;
+    }
+</style>

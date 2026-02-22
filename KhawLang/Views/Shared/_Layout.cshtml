@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - khaolang</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/khaolang.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a asp-area="" asp-controller="Home" asp-action="Index"><img src="~/img/Khao Lang LOGO.png" class="logo-1"></a>
+            <div class="nav_click">
+                <a asp-area="" asp-controller="Onmenu" asp-action="Index">ON THE MENU</a>
+                <a asp-area="" asp-controller="Plan" asp-action="Plans">PLANS</a>
+                <a asp-area="" asp-controller="Home" asp-action="Gift">GIFTS</a>
+                <a asp-area="" asp-controller="Home" asp-action="HOWISWORKS">HOW IS WORKS</a>
+                @if (ViewData["IsAdmin"] as bool? == true)
+                {
+                    <div class="nav-item px-2">
+                        <a class="nav-link text-dark dashboard-link" asp-area="" asp-controller="Meal" asp-action="Index">DashBoard</a>
+                    </div>
+
+                }
+
+            </div>
+            <div class="loginandsignup">
+                <div class="box-red"></div>
+                <div class="sign_up">
+                    <partial name="_LoginPartial" />
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container mw-100 p-0">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer>
+
+        <div class="nav_element">
+            <a href="#">Help & Contact</a>
+            <a href="#">How it Works</a>
+            <img src="~/img/Khao Lang 2.png" class="logo-2">
+            <a href="#">About us</a>
+            <a href="#">FAQs</a>
+        </div>
+        <div class="containerline">
+            <div class="line_white"></div>
+        </div>
+        <div class="nav_element2">
+            <p>© 2010 - 2023 </p>
+            <p>Privacy - Terms</p>
+        </div>
+
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+<style>
+    a {
+        text-decoration: none;
+    }
+
+    * {
+        text-decoration: none;
+        margin: 0;
+        padding-top: 0;
+        box-sizing: border-box;
+    }
+
+    header {
+        max-width:100%;
+        background-color: #FFFFFF;
+        height: 5vw;
+        position: relative;
+        font-family: 'Roboto', sans-serif;
+    }
+
+        header img {
+            width: 7.5vw;
+            height: 3.25vw;
+        }
+
+    body {
+        margin-bottom: 0px;
+    }
+
+    nav {
+        max-width:100%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding-top: 0.75vw;
+    }
+
+    .nav_click {
+        align-items: center;
+        color: #1E1E1E;
+        display: flex;
+        gap: 2.4vw;
+        padding-left: 4vw;
+        font-weight: 500;
+    }
+
+        .nav_click a {
+            color: #1E1E1E;
+        }
+
+    .loginandsignup {
+        font-size: 0.9vw;
+        display: flex;
+        position: relative;
+    }
+
+    nav .logo-1 {
+        margin-left: 2vw;
+    }
+
+    .loginandsignup a {
+        color: #1E1E1E;
+        font-weight: 500;
+    }
+
+    .nav_click {
+        margin-left: 30px;
+        font-size: 0.9vw;
+    }
+
+    .sign_up {
+        margin-left: 3vw;
+        color: white;
+        z-index: 5;
+    }
+
+        .sign_up a {
+            color: white;
+        }
+
+    .box-red {
+        top: -0.5vw;
+        right:-0.6vw;
+        z-index: 1;
+        width: 7vw;
+        height: 3.2vw;
+        position: absolute;
+        border-radius: 0.25vw;
+        background-color: #9B1525;
+    }
+    /*footer css*/
+    .logo-2 {
+        width: 7.75vw;
+        height: 3.9vw;
+    }
+
+    .nav_element2 {
+        height: 0.75vw;
+    }
+
+    a {
+        font-size: 0.9vw;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    footer {
+        height: 20vw;
+        background-color: #9B1525;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    .nav_element {
+        padding-top: 4.8vw;
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+    }
+
+        .nav_element a {
+            width: 6.75vw;
+            color: white;
+            font-size: 0.9vw;
+        }
+
+    .line_white {
+        width: 54.75vw;
+        height: 0.05vw;
+        background-color: white;
+    }
+
+    .containerline {
+        margin-top: 1.75vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav_element2 {
+        display: flex;
+        justify-content: center;
+        gap: 4.85vw;
+        margin-top: 2.15vw;
+    }
+
+    p {
+        font-size: 0.9vw;
+        color: #FFFFFF;
+    }
+</style>
+
+

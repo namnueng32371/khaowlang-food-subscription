@@ -1,0 +1,346 @@
+@{
+    @model IEnumerable<IGrouping<Meal, MealTag>>
+}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Kanit:wght@100;200;300;400;500;600;700;800&family=Karla:ital,wght@0,200;0,400;0,500;0,700;1,200;1,400;1,500;1,700&family=Montserrat:wght@500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+<style>
+    .cicle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 4.5vw;
+        width: 1.65vw;
+        height: 1.65vw;
+        border: solid #707070 0.05vw;
+    }
+
+
+    .TopBox {
+        margin-left: 20%;
+        margin-right: 20%;
+        margin-top: 2.5vw;
+        margin-bottom: 2.5vw;
+        background-color: white;
+        border-radius: 0.5vw;
+        box-shadow: 0vw 0.2vw 0.4vw rgba(0, 0, 0, 0.25);
+    }
+
+        .TopBox p {
+            color: black;
+            margin-top: 0.6vw;
+        }
+
+    .box1 img {
+        margin-left: 5vw;
+        margin-top: 1vw;
+        width: 2.5vw;
+        height: 3vw;
+    }
+
+    .lineplans {
+        background-color: #003366;
+        width: 6.8vw;
+        height: 0.45vw;
+        position: absolute;
+        top: 8.5vw;
+        left: 50.2vw;
+    }
+
+    .cicle {
+        position: relative;
+        font-size: 1vw;
+    }
+
+    .header {
+        background: #F5F5F5;
+        height: 5vw;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .logo {
+        margin-left: 2vw;
+    }
+
+    .header ul {
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        gap: 3vw;
+    }
+
+        .header ul li {
+            align-items: center;
+            display: flex;
+            list-style: none;
+            letter-spacing: 0.05vw;
+        }
+
+    a {
+        padding-left: 0.25vw;
+        font-size: 0.9vw;
+        color: black;
+        text-decoration: none;
+    }
+
+    .logo {
+        width: 7.5vw;
+        height: 3.25vw;
+    }
+
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- เรียกใช้ Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Meals</title>
+    <link rel="stylesheet" href="partcss.css">
+</head>
+
+<body>
+    <div class="header">
+        <ul>
+            <li> <div class="cicle">1</div><a href="#">Sign Up</a> </li>
+            <li>
+                <div class="cicle">2</div>
+                <a asp-area="" asp-controller="Plan" asp-action="Plans">Plans</a>
+            </li>
+            <li>
+                <div class="cicle">3</div>
+                <a asp-area="" asp-controller="Plan" asp-action="SelectMeals">Select Meals</a>
+            </li>
+            <li> <div class="cicle">4</div><a href="#">Place Order</a> </li>
+            <div class="lineplans">
+            </div>
+        </ul>
+    </div>
+
+    <!-- Nav -->
+
+    <!-- Banner -->
+    <section style=" background-image: url('img/bg-banner.png') ; background-position: center; background-size: cover;border:solid red 2px;" >
+        <div class="container text-white py-5">
+            <h2 class="display-3 fw-bold text-center" style="color: #1E1E1E; margin-top: 200px; margin-bottom: 100px;  font-family: 'Kanit', sans-serif;">
+                วางแผนมื้ออาหารของคุณ
+            </h2>
+			<!-- <a href="/Cart/PlaceOrder" class="button" style="background-color: #5E5E5E; color: white; border-radius: 20px; justify-content: center; align-items: center; padding: 20px 50px;"> TEST </a>-->
+            <div class="container d-flex justify-content-around align-items-center">
+                <p style="color: black; margin-top: 17px; font-weight: bold;">WEEK OF SEPTEMBER 4ND</p>
+
+                <div class="text-center">
+                    <a class="nav-link mt-4"  href="/Cart/GetUserCart">
+                        <span id="cartCount" class="badge text-bg-info" style="width: 80px; height: 50px; border-radius: 20px; text-align: center; display: flex; align-items: center; justify-content: center; font-size: 20px;margin-left:30vw;">
+                            0 <i class="fi fi-rr-shopping-cart" style="margin-left: 5px;"></i>
+                        </span>
+                        <i class="bi bi-cart text-white" style="margin-left: 10px;"></i>
+                    </a>
+                </div>
+
+                <a class="btn btn-lg fw-bold mx-3" asp-area="" asp-controller="Cart" asp-action="SelectMeals" style="background-color: #FF6B00; color:white; border-radius: 20px; padding: 10px 60px; ">
+                    Continue
+                </a>
+            </div>
+
+    </section>
+    <!-- Banner -->
+
+    <!-- Filter -->
+    <div class="Main">
+        <div class="row mt-5" style="width:100%; margin-bottom:100px;">
+            <!-- filter -->
+            <div class="col-2">
+                <div class="col-8" style="margin-left: 100px;">
+                    <div class="container" style="display: flex; justify-content: space-between;padding:0;">
+                        <div>
+                            <p style="font-weight: bold; color:black">Filter</p>
+                        </div>
+                        <div class="text-end">
+                            <a href="#" class="text-end">reset</a>
+                        </div>
+                    </div>
+                    <div class="line" style="width:195px;border:solid black 1px;height:1px;margin-bottom:20px;"></div>
+                    <div style="display: contents; margin-bottom: 10px;">
+                        <div class="dropdown" style="font-size: large; font-weight: bold;">Nutrition</div>
+                        <div class="font-end"><i class="fab fas fa-downarrow fas fa-downarrow icon"></i></div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="TopMenu" id="Toppick" />
+                            <label class="form-check-label" for="Toppick">Top chef pick</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="FastEasy" id="FastEasy" />
+                            <label class="form-check-label" for="FastEasy">Fast & Easy</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="HighPro" id="HighPro" />
+                            <label class="form-check-label" for="HighPro">High Protein</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="Highfib" id="Highfib" />
+                            <label class="form-check-label" for="Highfib">High Fiber</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="LowCal" id="LowCal" />
+                            <label class="form-check-label" for="LowCal">Low Calorie</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="LowSugar" id="LowSugar" />
+                            <label class="form-check-label" for="LowSugar">Low Added Sugar</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-type" class="form-check-input" value="LowSodi" id="LowSodi" />
+                            <label class="form-check-label" for="LowSodi">Low Sodium</label>
+                        </div>
+                    </div>
+                    <hr>
+                    <div style="display: contents; margin-bottom: 10px;">
+                        <div class="dropdown" style="font-size: large; font-weight: bold;">Excludes</div>
+                        <div class="font-end"><i class="fab fas fa-downarrow fas fa-downarrow icon"></i></div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Pork" id="Pork" />
+                            <label class="form-check-label" for="Pork">Pork</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Chicken" id="Chicken" />
+                            <label class="form-check-label" for="Chicken">Chicken</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Fish" id="Fish" />
+                            <label class="form-check-label" for="Fish">Fish</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Beef" id="Beef" />
+                            <label class="form-check-label" for="Beef">Beef</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Dairy" id="Dairy" />
+                            <label class="form-check-label" for="Dairy">Dairy</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Peanut" id="Peanut" />
+                            <label class="form-check-label" for="Peanut">Peanut</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Nuts" id="Nuts" />
+                            <label class="form-check-label" for="Nuts">Nuts</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Egg" id="Egg" />
+                            <label class="form-check-label" for="Egg">Egg</label>
+                        </div>
+                        <div class="form-check">
+                            <input  type="checkbox" name="tags-ingredient" class="form-check-input" value="Soy" id="Soy" />
+                            <label class="form-check-label" for="Soy">Soy</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- menu -->
+            <div class="col-10">
+                <div class="container">
+                    <div class="row" id="product-card">
+                        @foreach (var product in Model)
+                        {
+                            var meal = product.Key;
+                            @* var tags = product.Select(mt => mt.Tag); *@
+                            <div class="col-4 p-0 mt-3">
+                                <div class="card">
+                                    <img src="@Url.Content(meal.Image)" width="300px" height="200px" style="border-top-left-radius: 30px; border-top-right-radius: 30px" class="card-img-center" alt="...">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="card-title" style="  font-family: 'Kanit', sans-serif; width:250px; height:30px;color:white">@meal.Name</h5>
+                                        <p class="card-text" style=" font-family: 'Kanit', sans-serif;width:250px; height:60px;">@meal.Description</p>
+                                        <button type="button" onclick="add(@meal.MealId)" class="btn btn-primary" style="border-radius:2vw; font-family: 'Kanit', sans-serif;">Add to cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <style>
+        .card{
+            background-color: #003366;
+            width:300px;
+            height:400px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+    </style>
+   
+    <!-- Filter -->
+
+    <!-- เรียกใช้ Bootstrap 5 JavaScript (ต้องใช้ Popper.js และ jQuery) -->
+    @* <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script> *@
+</body>
+
+@* filter *@
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+
+<script>
+    async function add(Meal) {
+        console.log('-- -- -- Add: Click add to cart');
+        try {
+            console.log('-- -- -- Add: Try add');
+            var response = await fetch(`/Cart/AddItem?MealId=${Meal}`);
+            if (response.status == 200) {
+                var result = await response.json();
+                var cartCountEl = document.getElementById("cartCount");
+                cartCountEl.innerHTML = result;
+                window.location.href = "#cartCount";
+            }
+        } catch (err) {
+            console.log('-- -- -- Add:', err);
+        }
+    }
+
+    $(document).ready(function () {
+        $('input[type="checkbox"][name="tags-type"], input[type="checkbox"][name="tags-ingredient"]').on('change', function () {
+            var selectedTypeTags = $('input[type="checkbox"][name="tags-type"]:checked').map(function () {
+                return $(this).val();
+            }).get();
+
+            var selectedIngredientTags = $('input[type="checkbox"][name="tags-ingredient"]:checked').map(function () {
+                return $(this).val();
+            }).get();
+
+            console.log('Selected type tags:', selectedTypeTags);
+            console.log('Selected ingredient tags:', selectedIngredientTags);
+
+            $.ajax({
+                url: '@Url.Action("GetFilterMealBox", "Plan")',
+                type: 'POST',
+                dataType: 'html',
+                data: {
+                    typeTagNames: selectedTypeTags,
+                    ingredientTagNames: selectedIngredientTags
+                },
+                success: function (result) {
+                    console.log('-- -- --Filtered Meal data Success !');
+                    $('#product-card').html(result);
+                },
+                error: function () {
+                    console.log('-- -- --An error occurred while retrieving filtered Meal data.');
+                }
+            });
+        });
+    });
+</script>

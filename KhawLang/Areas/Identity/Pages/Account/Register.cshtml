@@ -1,0 +1,78 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Register";
+}
+}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+
+
+<div style="text-align: center; margin-top: 20px;background-color:#F2F2F2">
+    <p style="color: #003366;font-size: 40px; font-weight: bold; padding-top:30px;">Sign Up To Enjoy Our Meals!</p>
+    <p style="color: #003366;padding-bottom:30px;">By continuing, you agree to our Term of Use and consent to our Privacy Policy</p>
+</div>
+
+<section style="background-image: url('/wwwroot/img/bg-signup.png'); background-position: center; background-size: cover;  ">
+
+    <div class="container-Register mx-auto mt-5" style="background-color:#E5E5E5;width:550px;height:500px;border-radius:20px;margin-bottom:3vw; ">
+<div class="row">
+    <div class="col-md-10 mx-auto">
+        <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+            <h2 class="text-black mt-5 mb-3">Create a new account.</h2>
+        
+            <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+            <div class="form-floating mb-3">
+                    <input asp-for="Input.Email" class="form-control" style="border-radius:1vw; autocomplete="username" aria-required="true" placeholder="name@example.com" />
+                <label asp-for="Input.Email">Email</label>
+                <span asp-validation-for="Input.Email" class="text-danger"></span>
+            </div>
+            <div class="form-floating mb-3">
+                    <input asp-for="Input.Password" class="form-control" style="border-radius:1vw; autocomplete="new-password" aria-required="true" placeholder="password" />
+                <label asp-for="Input.Password">Password</label>
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3">
+                    <input asp-for="Input.ConfirmPassword" class="form-control" style="border-radius:1vw;margin-bottom:2vw; autocomplete=" new-password" aria-required="true" placeholder="password" />
+                <label asp-for="Input.ConfirmPassword">Confirm Password</label>
+                <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+            </div>
+                <hr />
+                <button id="registerSubmit" type="submit" class="w-100 btn btn-lg btn-primary" ;>Register</button>
+        </form>
+    </div>
+ 
+</div>
+    </div>
+    </section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+<style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        
+    }
+    * {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding-top: 0;
+        box-sizing: border-box;
+    }
+
+    .row {
+        width: 100%;
+    }
+
+    #registerSubmit {
+        margin-top:1vw;
+        background-color: #FF6B00;
+        border-color: #FF6B00;
+        font-family: 'Roboto', sans-serif;
+        font-weight: 600;
+        border-radius: 2vw;
+    }
+</style>
